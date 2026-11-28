@@ -70,7 +70,7 @@ def load_data(tickers: tuple):
     raw = yf.download(
         list(tickers),
         period=HIST_PERIOD,
-        interval="5m",
+        interval="1h",
         group_by="ticker",
         auto_adjust=True,
         prepost=False,
